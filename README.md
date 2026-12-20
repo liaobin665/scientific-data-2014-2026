@@ -16,6 +16,7 @@ data/                 Placeholder folder; archived derived data are downloaded s
 LICENSE               MIT License for code
 DATA_LICENSE.md       CC BY 4.0 for derived data and figures
 DATA_DICTIONARY.md    Description of derived tables and key variables
+SUPPLEMENTARY_NOTES.md  Article-type exclusion check and supplementary display-item list (moved from main manuscript)
 requirements.txt      Python dependencies
 ```
 
