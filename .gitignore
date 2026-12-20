@@ -1,0 +1,14 @@
+# Raw publisher full texts and local caches must not be committed
+data/raw/
+data/processed/
+data/external/
+outputs/figures/*.tmp
+*.zip
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+
+# Keep directory placeholder
+!data/.gitkeep
