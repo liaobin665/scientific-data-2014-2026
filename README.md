@@ -35,9 +35,9 @@ Final figures:
 
 ## Data availability
 
-Derived data are archived on **Zenodo**: `DOI to be inserted after deposit`.
+Derived data are archived on **Zenodo**: [10.5281/zenodo.25446796](https://doi.org/10.5281/zenodo.25446796).
 
-The archive contains paper-level derived features, topic assignments, network files, model outputs, figure source data, final figures, supplementary tables, and provenance logs. **Publisher full texts are not redistributed** because of copyright restrictions. The data archive does not include raw HTML/PDF files.
+The Zenodo file `ScientificData_2014-2026_derived_data_core_v1.zip` contains the core derived data: paper-level derived features, topic assignments, network files, model outputs, figure source data, provenance logs, README, data dictionary, and checksums. The complete package, including `history_features.csv`, `openalex_works.jsonl`, final figures (PNG + PDF) and supplementary tables (XLSX), is attached to the GitHub release [v1.0](https://github.com/liaobin665/scientific-data-2014-2026/releases/tag/v1.0) as `ScientificData_2014-2026_derived_data_v1.zip`. **Publisher full texts are not redistributed** because of copyright restrictions. Neither archive includes raw HTML/PDF files.
 
 To run the analysis locally, download the Zenodo archive and place its contents as follows:
 
@@ -95,4 +95,4 @@ The scripts `crawl_list.py`, `fetch.py`, `parse_article.py`, `extract.py`, `pdf_
 
 ## Citation and contact
 
-Citation information will be finalized after the Zenodo deposit and manuscript acceptance. For now please cite the manuscript and the Zenodo archive DOI once available.
+If you use the derived data or figures, please cite the Zenodo archive: Liao, B. (2026). *Derived dataset for: Research content, collaboration patterns, and documentation practices of data papers in Scientific Data, 2014–2026* (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25446796. Please also cite the corresponding manuscript once published.
